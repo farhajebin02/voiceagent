@@ -1,0 +1,7 @@
+agno
+groq
+mysql-connector-python
+python-dotenv
+python-dateutil
+google-cloud-speech
+pyaudio

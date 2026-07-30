@@ -1,0 +1,19 @@
+# Secrets
+.env
+*-service-account*.json
+*credentials*.json
+
+# Logs
+*.log
+
+# Audio recordings
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
